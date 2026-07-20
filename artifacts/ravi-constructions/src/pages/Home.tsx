@@ -85,6 +85,7 @@ export default function HomePage() {
             className="md:hidden text-foreground p-2"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
+
             {isMobileMenuOpen ? <X /> : <Menu />}
           </button>
         </div>

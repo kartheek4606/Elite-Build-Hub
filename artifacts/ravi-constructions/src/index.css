@@ -46,39 +46,39 @@
 }
 
 :root {
-  /* White & Burnished Gold — Bright, clean, luxury */
-  color-scheme: light;
+  /* Warm Dark Charcoal & Burnished Gold — Luxury hotel lobby */
+  color-scheme: dark;
 
-  --background: 40 30% 97%;    /* #FAF8F4 — warm cream white */
-  --foreground: 20 15% 10%;    /* #1A1714 — deep charcoal */
+  --background: 28 14% 10%;    /* #1C1810 — warm dark umber/charcoal */
+  --foreground: 36 35% 93%;    /* #EDE8DC — warm off-white */
 
-  --border: 38 20% 86%;
-  --input: 38 20% 86%;
-  --ring: 42 88% 42%;
+  --border: 30 12% 20%;
+  --input: 30 12% 20%;
+  --ring: 42 95% 55%;
 
-  --card: 0 0% 100%;           /* pure white cards */
-  --card-foreground: 20 15% 10%;
-  --card-border: 38 18% 90%;
+  --card: 28 12% 14%;          /* #241F15 — slightly lighter warm dark */
+  --card-foreground: 36 35% 93%;
+  --card-border: 30 12% 22%;
 
-  --popover: 0 0% 100%;
-  --popover-foreground: 20 15% 10%;
-  --popover-border: 38 18% 88%;
+  --popover: 28 12% 14%;
+  --popover-foreground: 36 35% 93%;
+  --popover-border: 30 12% 22%;
 
-  --primary: 42 88% 42%;       /* #C89910 — rich deep gold */
-  --primary-foreground: 0 0% 100%;
-  --primary-border: 42 88% 34%;
+  --primary: 42 95% 55%;       /* #F5B81A — vivid burnished gold */
+  --primary-foreground: 28 14% 8%;
+  --primary-border: 42 95% 44%;
 
-  --secondary: 38 20% 93%;
-  --secondary-foreground: 20 15% 10%;
-  --secondary-border: 38 18% 86%;
+  --secondary: 30 12% 18%;
+  --secondary-foreground: 36 35% 93%;
+  --secondary-border: 30 12% 24%;
 
-  --muted: 38 18% 93%;
-  --muted-foreground: 20 8% 46%;
-  --muted-border: 38 16% 88%;
+  --muted: 28 10% 16%;
+  --muted-foreground: 32 14% 56%;   /* warm mid-grey */
+  --muted-border: 28 10% 22%;
 
-  --accent: 42 88% 42%;
-  --accent-foreground: 0 0% 100%;
-  --accent-border: 42 88% 34%;
+  --accent: 42 95% 55%;
+  --accent-foreground: 28 14% 8%;
+  --accent-border: 42 95% 44%;
 
   --app-font-sans: 'Manrope', sans-serif;
   --app-font-serif: 'Cinzel', serif;
@@ -105,11 +105,11 @@ html {
 
 /* Glassmorphism utility */
 .glass-panel {
-  background: rgba(250, 248, 244, 0.82);
+  background: rgba(28, 24, 16, 0.80);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(200, 153, 16, 0.2);
-  box-shadow: 0 4px 32px rgba(200, 153, 16, 0.08);
+  border: 1px solid rgba(245, 184, 26, 0.18);
+  box-shadow: 0 4px 32px rgba(245, 184, 26, 0.06);
 }
 
 /* Subtle gold gradient text */
