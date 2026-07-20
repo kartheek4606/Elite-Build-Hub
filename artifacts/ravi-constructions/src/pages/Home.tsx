@@ -56,7 +56,7 @@ export default function HomePage() {
       <div className="texture-overlay" />
       
       {/* Navigation */}
-      <nav className="fixed top-0 inset-x-0 z-40 glass-panel border-b border-white/5 transition-all duration-300">
+      <nav className="fixed top-0 inset-x-0 z-40 glass-panel border-b border-border transition-all duration-300">
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
           <div className="flex items-center gap-3 cursor-pointer" onClick={() => scrollTo('hero')}>
             <div className="h-12 w-12 rounded-md overflow-hidden bg-white flex items-center justify-center shrink-0">
@@ -82,7 +82,7 @@ export default function HomePage() {
           </div>
 
           <button 
-            className="md:hidden text-white p-2"
+            className="md:hidden text-foreground p-2"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
             {isMobileMenuOpen ? <X /> : <Menu />}
@@ -152,7 +152,7 @@ export default function HomePage() {
               
               <button 
                 onClick={() => openWhatsApp("Hi Triveni Constructions, I'd like to discuss a project.")}
-                className="px-8 py-4 border border-primary/50 text-white font-semibold uppercase tracking-wider hover:bg-primary/10 transition-colors flex items-center justify-center gap-2"
+                className="px-8 py-4 border-2 border-primary text-foreground font-semibold uppercase tracking-wider hover:bg-primary hover:text-primary-foreground transition-colors flex items-center justify-center gap-2"
               >
                 <Phone className="w-5 h-5 text-primary" /> WhatsApp Us
               </button>
@@ -288,7 +288,7 @@ export default function HomePage() {
 
           <div className="flex overflow-x-auto gap-6 pb-12 snap-x snap-mandatory scrollbar-hide">
             {[
-              { name: "Rajesh Reddy", text: "Ravi Constructions delivered our farmhouse in Moinabad perfectly on schedule. The attention to detail in the stonework and interior finishes is unmatched. Highly recommended." },
+              { name: "Rajesh Reddy", text: "Triveni Constructions delivered our farmhouse in Moinabad perfectly on schedule. The attention to detail in the stonework and interior finishes is unmatched. Highly recommended." },
               { name: "Priya Sharma", text: "We hired them for a turnkey commercial project. They handled everything from approvals to final handover with extreme professionalism. A premium experience throughout." },
               { name: "Mohammed Irfan", text: "The quality of materials used and the structural integrity is exactly what we paid for. No compromises. They are truly the best luxury builders in Hyderabad." },
               { name: "Sunita Naidu", text: "Remodeling our 20-year-old home felt daunting until we met their team. They preserved the original charm while giving it a spectacular modern luxury feel." },
@@ -304,8 +304,8 @@ export default function HomePage() {
                 <p className="text-muted-foreground text-lg italic mb-8 leading-relaxed">
                   "{review.text}"
                 </p>
-                <div className="flex items-center gap-4 border-t border-white/10 pt-6">
-                  <div className="w-12 h-12 bg-zinc-800 rounded-full flex items-center justify-center font-serif font-bold text-xl text-primary">
+                <div className="flex items-center gap-4 border-t border-border pt-6">
+                  <div className="w-12 h-12 bg-primary/15 rounded-full flex items-center justify-center font-serif font-bold text-xl text-primary">
                     {review.name.charAt(0)}
                   </div>
                   <div>
