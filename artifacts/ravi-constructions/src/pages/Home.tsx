@@ -58,8 +58,14 @@ export default function HomePage() {
       {/* Navigation */}
       <nav className="fixed top-0 inset-x-0 z-40 glass-panel border-b border-white/5 transition-all duration-300">
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-          <div className="flex items-center cursor-pointer" onClick={() => scrollTo('hero')}>
-            <img src={triveniLogoPath} alt="Triveni Constructions" className="h-14 w-auto object-contain" style={{ background: 'transparent', mixBlendMode: 'multiply', filter: 'none' }} />
+          <div className="flex items-center gap-3 cursor-pointer" onClick={() => scrollTo('hero')}>
+            <div className="h-12 w-12 rounded-md overflow-hidden bg-white flex items-center justify-center shrink-0">
+              <img src={triveniLogoPath} alt="Triveni Constructions Logo" className="h-11 w-11 object-contain" />
+            </div>
+            <span className="font-serif font-bold tracking-widest uppercase leading-tight text-foreground">
+              <span className="text-primary text-lg block">Triveni</span>
+              <span className="text-xs tracking-[0.25em] text-muted-foreground">Constructions</span>
+            </span>
           </div>
           
           <div className="hidden md:flex items-center gap-8 text-sm font-medium uppercase tracking-widest text-muted-foreground">
@@ -388,7 +394,15 @@ export default function HomePage() {
       <footer className="bg-card py-12 border-t border-border">
         <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
           <div>
-            <img src={triveniLogoPath} alt="Triveni Constructions" className="h-16 w-auto object-contain mb-2" />
+            <div className="flex items-center gap-3 mb-3">
+              <div className="h-12 w-12 rounded-md overflow-hidden bg-white flex items-center justify-center shrink-0">
+                <img src={triveniLogoPath} alt="Triveni Constructions Logo" className="h-11 w-11 object-contain" />
+              </div>
+              <span className="font-serif font-bold tracking-widest uppercase leading-tight">
+                <span className="text-primary text-lg block">Triveni</span>
+                <span className="text-xs tracking-[0.25em] text-muted-foreground">Constructions</span>
+              </span>
+            </div>
             <p className="text-muted-foreground text-sm max-w-sm">
               Premium construction and architectural services in {COMPANY_ADDRESS}.
             </p>
