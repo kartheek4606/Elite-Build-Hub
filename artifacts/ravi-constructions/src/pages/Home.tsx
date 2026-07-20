@@ -87,14 +87,22 @@ export default function HomePage() {
 
       {/* Dropdown Nav Menu */}
       {isMobileMenuOpen && (
-        <div className="fixed top-20 right-6 z-30 bg-background border border-border shadow-xl py-3 min-w-[200px]">
-          <button onClick={() => scrollTo('services')} className="w-full text-left px-6 py-3 font-medium text-sm uppercase tracking-widest hover:text-primary hover:bg-muted transition-colors">Services</button>
-          <button onClick={() => scrollTo('why-us')} className="w-full text-left px-6 py-3 font-medium text-sm uppercase tracking-widest hover:text-primary hover:bg-muted transition-colors">Why Us</button>
-          <button onClick={() => scrollTo('reviews')} className="w-full text-left px-6 py-3 font-medium text-sm uppercase tracking-widest hover:text-primary hover:bg-muted transition-colors">Reviews</button>
-          <button onClick={() => scrollTo('contact')} className="w-full text-left px-6 py-3 font-medium text-sm uppercase tracking-widest hover:text-primary hover:bg-muted transition-colors">Contact</button>
-          <button onClick={() => scrollTo('location')} className="w-full text-left px-6 py-3 font-medium text-sm uppercase tracking-widest hover:text-primary hover:bg-muted transition-colors">Our Location</button>
-          <div className="mx-6 my-2 border-t border-border" />
-          <button onClick={() => scrollTo('quote')} className="w-full text-left px-6 py-3 font-semibold text-sm uppercase tracking-widest text-primary hover:bg-primary/10 transition-colors">Get Quote →</button>
+        <div className="fixed top-[72px] right-4 z-30 bg-background border border-border shadow-lg py-1.5 min-w-[170px]">
+          {[
+            { label: 'Services', id: 'services' },
+            { label: 'Why Us', id: 'why-us' },
+            { label: 'Reviews', id: 'reviews' },
+            { label: 'Contact', id: 'contact' },
+            { label: 'Our Location', id: 'location' },
+          ].map(item => (
+            <button key={item.id} onClick={() => scrollTo(item.id)} className="w-full text-left px-5 py-2 text-sm font-medium hover:text-primary hover:bg-muted transition-colors">
+              {item.label}
+            </button>
+          ))}
+          <div className="mx-4 my-1 border-t border-border" />
+          <button onClick={() => scrollTo('quote')} className="w-full text-left px-5 py-2 text-sm font-semibold text-primary hover:bg-primary/10 transition-colors">
+            Get Quote
+          </button>
         </div>
       )}
 
