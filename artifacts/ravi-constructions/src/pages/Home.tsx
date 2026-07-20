@@ -455,6 +455,33 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Free Site Visit Banner */}
+      <section className="py-16 bg-primary border-t border-primary">
+        <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-8">
+          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={staggerContainer}>
+            <motion.div variants={fadeUp} className="flex items-center gap-3 mb-2">
+              <CheckCircle2 className="w-6 h-6 text-primary-foreground" />
+              <span className="text-primary-foreground font-semibold tracking-widest uppercase text-sm">100% Free · No Obligation</span>
+            </motion.div>
+            <motion.h2 variants={fadeUp} className="text-3xl md:text-4xl font-serif font-bold text-primary-foreground mb-2">
+              Book a Free Site Visit — On Us
+            </motion.h2>
+            <motion.p variants={fadeUp} className="text-primary-foreground/80 max-w-xl">
+              Our expert team will visit your plot, assess requirements, and share a detailed plan — completely free, zero commitment.
+            </motion.p>
+          </motion.div>
+          <motion.button
+            initial={{ opacity: 0, scale: 0.95 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true }}
+            onClick={() => openWhatsApp("Hi Triveni Constructions, I'd like to book a FREE site visit. Please let me know the available slots.")}
+            className="shrink-0 bg-primary-foreground text-primary font-bold uppercase tracking-widest px-10 py-4 hover:bg-primary-foreground/90 transition-all text-sm whitespace-nowrap"
+          >
+            Book Free Site Visit →
+          </motion.button>
+        </div>
+      </section>
+
       {/* 8. & 9. Forms Section */}
       <section id="contact" className="py-32 bg-card/60 border-t border-border relative">
         <div className="max-w-7xl mx-auto px-6">
@@ -475,7 +502,7 @@ export default function HomePage() {
               
               <AskForm />
               
-              <motion.div variants={fadeUp} className="pt-12 border-t border-white/10 space-y-6">
+              <motion.div variants={fadeUp} className="pt-12 border-t border-border space-y-6">
                 <div className="flex items-center gap-4">
                   <div className="w-12 h-12 bg-primary/10 flex items-center justify-center">
                     <Phone className="w-5 h-5 text-primary" />
@@ -526,7 +553,86 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 7. Footer */}
+      {/* Office Location */}
+      <section id="location" className="py-24 border-t border-border">
+        <div className="max-w-7xl mx-auto px-6">
+          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={staggerContainer} className="mb-12">
+            <motion.div variants={fadeUp} className="flex items-center gap-3 mb-4">
+              <div className="h-[1px] w-10 bg-primary" />
+              <span className="text-primary font-medium tracking-[0.2em] uppercase text-sm">Find Us</span>
+            </motion.div>
+            <motion.h2 variants={fadeUp} className="text-4xl md:text-5xl font-serif font-bold">
+              Our <span className="text-primary">Office Location</span>
+            </motion.h2>
+          </motion.div>
+
+          <div className="grid lg:grid-cols-2 gap-12 items-start">
+            {/* Address details */}
+            <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={staggerContainer} className="space-y-8">
+              <motion.div variants={fadeUp} className="flex items-start gap-5">
+                <div className="w-12 h-12 bg-primary/10 flex items-center justify-center shrink-0 mt-1">
+                  <MapPin className="w-5 h-5 text-primary" />
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground uppercase tracking-wider mb-1">Address</p>
+                  <p className="font-serif text-xl leading-snug">Moinabad, Rangareddy District</p>
+                  <p className="font-serif text-xl leading-snug">Hyderabad – 501504</p>
+                  <p className="text-muted-foreground text-sm mt-1">Telangana, India</p>
+                </div>
+              </motion.div>
+              <motion.div variants={fadeUp} className="flex items-start gap-5">
+                <div className="w-12 h-12 bg-primary/10 flex items-center justify-center shrink-0 mt-1">
+                  <Phone className="w-5 h-5 text-primary" />
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground uppercase tracking-wider mb-1">Call / WhatsApp</p>
+                  <p className="font-serif text-xl">+91 7842216361</p>
+                </div>
+              </motion.div>
+              <motion.div variants={fadeUp} className="flex items-start gap-5">
+                <div className="w-12 h-12 bg-primary/10 flex items-center justify-center shrink-0 mt-1">
+                  <Mail className="w-5 h-5 text-primary" />
+                </div>
+                <div>
+                  <p className="text-sm text-muted-foreground uppercase tracking-wider mb-1">Email</p>
+                  <p className="font-serif text-xl">{COMPANY_EMAIL}</p>
+                </div>
+              </motion.div>
+              <motion.a
+                variants={fadeUp}
+                href="https://maps.app.goo.gl/32dwMFv6PQKw5VLy5"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-8 py-4 font-semibold uppercase tracking-widest text-sm hover:bg-primary/90 transition-colors"
+              >
+                <MapPin className="w-4 h-4" /> Get Directions
+              </motion.a>
+            </motion.div>
+
+            {/* Google Maps Embed */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.7 }}
+              className="rounded-sm overflow-hidden border border-border shadow-sm"
+            >
+              <iframe
+                src="https://maps.google.com/maps?q=Moinabad,+Rangareddy+District,+Hyderabad,+Telangana+501504&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="420"
+                style={{ border: 0 }}
+                allowFullScreen
+                loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
+                title="Triveni Constructions Office Location"
+              />
+            </motion.div>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
       <footer className="bg-card py-12 border-t border-border">
         <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
           <div>
