@@ -113,10 +113,10 @@ export default function HomePage() {
           <img 
             src={heroBgPath} 
             alt="Luxury modern mansion under construction at twilight" 
-            className="w-full h-full object-cover opacity-40"
+            className="w-full h-full object-cover opacity-75"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />
-          <div className="absolute inset-0 bg-gradient-to-r from-background via-background/50 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-background/30 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-background/80 via-background/20 to-transparent" />
         </div>
 
         <div className="relative z-10 max-w-7xl w-full mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
