@@ -18,6 +18,14 @@ import {
 import heroBgPath from '@assets/generated_images/hero-bg.jpg';
 import textureBgPath from '@assets/generated_images/texture-bg.jpg';
 import triveniLogoPath from '@assets/triveni_logo.png';
+import residentialImg from '@assets/residential-building.jpeg';
+import farmhouse1 from '@assets/farmhouse-1.jpeg';
+import farmhouse2 from '@assets/farmhouse-2.jpeg';
+import farmhouse3 from '@assets/farmhouse-3.jpeg';
+import farmhouse4 from '@assets/farmhouse-4.jpeg';
+import farmhouse5 from '@assets/farmhouse-5.jpeg';
+import farmhouse6 from '@assets/farmhouse-6.jpeg';
+import schoolImg from '@assets/school-challenger.jpeg';
 
 const WHATSAPP_NUMBER = "917842216361";
 const COMPANY_NAME = "Triveni Constructions";
@@ -320,7 +328,134 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 5. & 6. Forms Section */}
+      {/* 5. Residential Building Section */}
+      <section id="projects-residential" className="py-24 border-t border-border">
+        <div className="max-w-7xl mx-auto px-6">
+          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={staggerContainer} className="mb-12">
+            <motion.div variants={fadeUp} className="flex items-center gap-3 mb-4">
+              <div className="h-[1px] w-10 bg-primary" />
+              <span className="text-primary font-medium tracking-[0.2em] uppercase text-sm">Our Work</span>
+            </motion.div>
+            <motion.h2 variants={fadeUp} className="text-4xl md:text-5xl font-serif font-bold mb-3">
+              Residential <span className="text-primary">Building</span>
+            </motion.h2>
+            <motion.div variants={fadeUp} className="flex items-center gap-2 text-muted-foreground">
+              <MapPin className="w-4 h-4 text-primary shrink-0" />
+              <span className="text-sm tracking-wide">Moinabad, Hyderabad</span>
+            </motion.div>
+          </motion.div>
+
+          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}>
+            <div className="relative overflow-hidden rounded-sm group">
+              <img
+                src={residentialImg}
+                alt="Residential building — Moinabad, Hyderabad"
+                className="w-full max-h-[620px] object-cover object-center transition-transform duration-700 group-hover:scale-105"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-foreground/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+            </div>
+            <div className="mt-6 flex items-start justify-between gap-4">
+              <p className="text-muted-foreground max-w-xl leading-relaxed">
+                A premium 3-storey residential home featuring signature terracotta jali façade, glass balcony railings, and bespoke wooden gate — crafted for modern luxury living.
+              </p>
+              <span className="shrink-0 text-xs tracking-[0.2em] uppercase text-primary border border-primary/30 px-3 py-1.5">Completed</span>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* 6. Farmhouse Section */}
+      <section id="projects-farmhouse" className="py-24 bg-card/50 border-t border-border">
+        <div className="max-w-7xl mx-auto px-6">
+          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={staggerContainer} className="mb-12">
+            <motion.div variants={fadeUp} className="flex items-center gap-3 mb-4">
+              <div className="h-[1px] w-10 bg-primary" />
+              <span className="text-primary font-medium tracking-[0.2em] uppercase text-sm">Our Work</span>
+            </motion.div>
+            <motion.h2 variants={fadeUp} className="text-4xl md:text-5xl font-serif font-bold mb-3">
+              Luxury <span className="text-primary">Farmhouse</span>
+            </motion.h2>
+            <motion.div variants={fadeUp} className="flex items-center gap-2 text-muted-foreground">
+              <MapPin className="w-4 h-4 text-primary shrink-0" />
+              <span className="text-sm tracking-wide">Tolkatta, Hyderabad</span>
+            </motion.div>
+          </motion.div>
+
+          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={staggerContainer}>
+            {/* Large feature + side stack */}
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-3 mb-3">
+              <div className="md:col-span-2 overflow-hidden rounded-sm group relative">
+                <img src={farmhouse3} alt="Farmhouse pool area" className="w-full h-[420px] object-cover transition-transform duration-700 group-hover:scale-105" />
+              </div>
+              <div className="flex flex-col gap-3">
+                <div className="overflow-hidden rounded-sm group flex-1 relative">
+                  <img src={farmhouse4} alt="Farmhouse glass pavilion" className="w-full h-full min-h-[200px] object-cover transition-transform duration-700 group-hover:scale-105" />
+                </div>
+                <div className="overflow-hidden rounded-sm group flex-1 relative">
+                  <img src={farmhouse5} alt="Farmhouse entrance exterior" className="w-full h-full min-h-[200px] object-cover transition-transform duration-700 group-hover:scale-105" />
+                </div>
+              </div>
+            </div>
+            {/* Bottom row */}
+            <div className="grid grid-cols-3 gap-3">
+              <div className="overflow-hidden rounded-sm group">
+                <img src={farmhouse1} alt="Farmhouse gate" className="w-full h-52 object-cover transition-transform duration-700 group-hover:scale-105" />
+              </div>
+              <div className="overflow-hidden rounded-sm group">
+                <img src={farmhouse2} alt="Farmhouse exterior wall" className="w-full h-52 object-cover transition-transform duration-700 group-hover:scale-105" />
+              </div>
+              <div className="overflow-hidden rounded-sm group">
+                <img src={farmhouse6} alt="Farmhouse pool landscape" className="w-full h-52 object-cover transition-transform duration-700 group-hover:scale-105" />
+              </div>
+            </div>
+            <div className="mt-6 flex items-start justify-between gap-4">
+              <p className="text-muted-foreground max-w-xl leading-relaxed">
+                A sprawling luxury farmhouse retreat complete with a resort-style pool, lush tropical landscaping, terracotta jali walls, and a glass greenhouse pavilion — redefining open-air luxury.
+              </p>
+              <span className="shrink-0 text-xs tracking-[0.2em] uppercase text-primary border border-primary/30 px-3 py-1.5">Completed</span>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* 7. School Section */}
+      <section id="projects-school" className="py-24 border-t border-border">
+        <div className="max-w-7xl mx-auto px-6">
+          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={staggerContainer} className="mb-12">
+            <motion.div variants={fadeUp} className="flex items-center gap-3 mb-4">
+              <div className="h-[1px] w-10 bg-primary" />
+              <span className="text-primary font-medium tracking-[0.2em] uppercase text-sm">Our Work</span>
+            </motion.div>
+            <motion.h2 variants={fadeUp} className="text-4xl md:text-5xl font-serif font-bold mb-1">
+              Dr. Amina Karim <span className="text-primary">Educational Complex</span>
+            </motion.h2>
+            <motion.p variants={fadeUp} className="text-muted-foreground text-sm mb-3">Challenger Group of Institutions — International School · Junior College · Degree College</motion.p>
+            <motion.div variants={fadeUp} className="flex items-center gap-2 text-muted-foreground">
+              <MapPin className="w-4 h-4 text-primary shrink-0" />
+              <span className="text-sm tracking-wide">Moinabad, Hyderabad</span>
+            </motion.div>
+          </motion.div>
+
+          <motion.div initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp}>
+            <div className="relative overflow-hidden rounded-sm group">
+              <img
+                src={schoolImg}
+                alt="Dr. Amina Karim Educational Complex — Moinabad, Hyderabad"
+                className="w-full max-h-[620px] object-cover object-top transition-transform duration-700 group-hover:scale-105"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-foreground/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+            </div>
+            <div className="mt-6 flex items-start justify-between gap-4">
+              <p className="text-muted-foreground max-w-xl leading-relaxed">
+                A landmark multi-storey educational campus built for the Challenger Group of Institutions, housing an international school, junior college, and degree college under one roof.
+              </p>
+              <span className="shrink-0 text-xs tracking-[0.2em] uppercase text-primary border border-primary/30 px-3 py-1.5">Completed</span>
+            </div>
+          </motion.div>
+        </div>
+      </section>
+
+      {/* 8. & 9. Forms Section */}
       <section id="contact" className="py-32 bg-card/60 border-t border-border relative">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid lg:grid-cols-2 gap-16">
