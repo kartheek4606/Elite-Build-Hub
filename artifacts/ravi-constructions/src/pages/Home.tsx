@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { 
-  Building2, 
   Home, 
   Paintbrush, 
   Wrench, 
   MapPin, 
   Hammer, 
+  Building2,
   Phone, 
   Mail, 
   ArrowRight,
@@ -17,9 +17,10 @@ import {
 } from 'lucide-react';
 import heroBgPath from '@assets/generated_images/hero-bg.jpg';
 import textureBgPath from '@assets/generated_images/texture-bg.jpg';
+import triveniLogoPath from '@assets/triveni_logo.png';
 
 const WHATSAPP_NUMBER = "917842216361";
-const COMPANY_NAME = "Ravi Constructions";
+const COMPANY_NAME = "Triveni Constructions";
 const COMPANY_EMAIL = "ravicontractor89@gmail.com";
 const COMPANY_ADDRESS = "Moinabad, Rangareddy District, Hyderabad – 501504, Telangana, India";
 
@@ -57,11 +58,8 @@ export default function HomePage() {
       {/* Navigation */}
       <nav className="fixed top-0 inset-x-0 z-40 glass-panel border-b border-white/5 transition-all duration-300">
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-          <div className="flex items-center gap-2 cursor-pointer" onClick={() => scrollTo('hero')}>
-            <Building2 className="w-8 h-8 text-primary" />
-            <span className="font-serif font-bold text-xl tracking-wider uppercase text-white">
-              Ravi <span className="text-primary">Constructions</span>
-            </span>
+          <div className="flex items-center cursor-pointer" onClick={() => scrollTo('hero')}>
+            <img src={triveniLogoPath} alt="Triveni Constructions" className="h-14 w-auto object-contain" style={{ background: 'transparent', mixBlendMode: 'multiply', filter: 'none' }} />
           </div>
           
           <div className="hidden md:flex items-center gap-8 text-sm font-medium uppercase tracking-widest text-muted-foreground">
@@ -147,7 +145,7 @@ export default function HomePage() {
               </button>
               
               <button 
-                onClick={() => openWhatsApp("Hi Ravi Constructions, I'd like to discuss a project.")}
+                onClick={() => openWhatsApp("Hi Triveni Constructions, I'd like to discuss a project.")}
                 className="px-8 py-4 border border-primary/50 text-white font-semibold uppercase tracking-wider hover:bg-primary/10 transition-colors flex items-center justify-center gap-2"
               >
                 <Phone className="w-5 h-5 text-primary" /> WhatsApp Us
@@ -208,7 +206,7 @@ export default function HomePage() {
       </section>
 
       {/* 3. Why Choose Us */}
-      <section id="why-us" className="py-32 bg-zinc-950 relative overflow-hidden border-y border-white/5">
+      <section id="why-us" className="py-32 bg-card/60 relative overflow-hidden border-y border-border">
         <div className="absolute inset-0 opacity-20" style={{ backgroundImage: `url(${textureBgPath})`, backgroundSize: 'cover', backgroundPosition: 'center' }} />
         
         <div className="max-w-7xl mx-auto px-6 relative z-10">
@@ -316,7 +314,7 @@ export default function HomePage() {
       </section>
 
       {/* 5. & 6. Forms Section */}
-      <section id="contact" className="py-32 bg-zinc-950 border-t border-white/5 relative">
+      <section id="contact" className="py-32 bg-card/60 border-t border-border relative">
         <div className="max-w-7xl mx-auto px-6">
           <div className="grid lg:grid-cols-2 gap-16">
             
@@ -387,22 +385,17 @@ export default function HomePage() {
       </section>
 
       {/* 7. Footer */}
-      <footer className="bg-black py-12 border-t border-white/5">
+      <footer className="bg-card py-12 border-t border-border">
         <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
           <div>
-            <div className="flex items-center gap-2 mb-2">
-              <Building2 className="w-6 h-6 text-primary" />
-              <span className="font-serif font-bold text-xl tracking-wider uppercase">
-                Ravi <span className="text-primary">Constructions</span>
-              </span>
-            </div>
+            <img src={triveniLogoPath} alt="Triveni Constructions" className="h-16 w-auto object-contain mb-2" />
             <p className="text-muted-foreground text-sm max-w-sm">
               Premium construction and architectural services in {COMPANY_ADDRESS}.
             </p>
           </div>
           
           <div className="flex flex-col items-end gap-2 text-sm text-muted-foreground">
-            <button onClick={() => openWhatsApp("Hello Ravi Constructions")} className="hover:text-primary transition-colors flex items-center gap-2">
+            <button onClick={() => openWhatsApp("Hello Triveni Constructions")} className="hover:text-primary transition-colors flex items-center gap-2">
               <Phone className="w-4 h-4" /> +91 7842216361
             </button>
             <a href={`mailto:${COMPANY_EMAIL}`} className="hover:text-primary transition-colors flex items-center gap-2">
@@ -410,7 +403,7 @@ export default function HomePage() {
             </a>
           </div>
         </div>
-        <div className="max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-white/10 text-center text-zinc-600 text-sm">
+        <div className="max-w-7xl mx-auto px-6 mt-12 pt-8 border-t border-border text-center text-muted-foreground text-sm">
           &copy; {new Date().getFullYear()} {COMPANY_NAME}. All rights reserved.
         </div>
       </footer>
@@ -439,7 +432,7 @@ function AskForm() {
           required
           value={name}
           onChange={(e) => setName(e.target.value)}
-          className="w-full bg-zinc-900 border border-zinc-800 p-4 focus:border-primary outline-none transition-colors"
+          className="w-full bg-card border border-border p-4 focus:border-primary outline-none transition-colors text-foreground placeholder:text-muted-foreground"
         />
       </div>
       <div>
@@ -449,12 +442,12 @@ function AskForm() {
           rows={4}
           value={question}
           onChange={(e) => setQuestion(e.target.value)}
-          className="w-full bg-zinc-900 border border-zinc-800 p-4 focus:border-primary outline-none transition-colors resize-none"
+          className="w-full bg-card border border-border p-4 focus:border-primary outline-none transition-colors resize-none text-foreground placeholder:text-muted-foreground"
         />
       </div>
       <button 
         type="submit"
-        className="px-8 py-4 bg-zinc-100 text-black font-semibold hover:bg-white transition-colors w-full uppercase tracking-wider flex items-center justify-center gap-2"
+        className="px-8 py-4 bg-primary text-primary-foreground font-semibold hover:bg-primary/90 transition-colors w-full uppercase tracking-wider flex items-center justify-center gap-2"
       >
         Send on WhatsApp <ArrowRight className="w-5 h-5" />
       </button>
@@ -485,7 +478,7 @@ function QuoteForm() {
             required
             value={name}
             onChange={(e) => setName(e.target.value)}
-            className="w-full bg-black/50 border border-white/10 p-4 focus:border-primary outline-none transition-colors text-white"
+            className="w-full bg-background border border-border p-4 focus:border-primary outline-none transition-colors text-foreground"
           />
         </motion.div>
         <motion.div variants={fadeUp}>
@@ -495,7 +488,7 @@ function QuoteForm() {
             required
             value={phone}
             onChange={(e) => setPhone(e.target.value)}
-            className="w-full bg-black/50 border border-white/10 p-4 focus:border-primary outline-none transition-colors text-white"
+            className="w-full bg-background border border-border p-4 focus:border-primary outline-none transition-colors text-foreground"
           />
         </motion.div>
       </div>
@@ -507,7 +500,7 @@ function QuoteForm() {
             required
             value={service}
             onChange={(e) => setService(e.target.value)}
-            className="w-full bg-black/50 border border-white/10 p-4 focus:border-primary outline-none transition-colors text-white appearance-none cursor-pointer"
+            className="w-full bg-background border border-border p-4 focus:border-primary outline-none transition-colors text-foreground appearance-none cursor-pointer"
           >
             <option value="" disabled>Select a service...</option>
             <option value="Residential Homes">Residential Homes</option>
@@ -530,7 +523,7 @@ function QuoteForm() {
           rows={5}
           value={details}
           onChange={(e) => setDetails(e.target.value)}
-          className="w-full bg-black/50 border border-white/10 p-4 focus:border-primary outline-none transition-colors resize-none text-white"
+          className="w-full bg-background border border-border p-4 focus:border-primary outline-none transition-colors resize-none text-foreground placeholder:text-muted-foreground"
           placeholder="Briefly describe your requirements, timeline, or plot size..."
         />
       </motion.div>
