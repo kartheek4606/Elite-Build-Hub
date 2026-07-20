@@ -46,39 +46,39 @@
 }
 
 :root {
-  /* Warm Dark Charcoal & Burnished Gold — Luxury hotel lobby */
-  color-scheme: dark;
+  /* Clean White & Vivid Gold — Bright luxury */
+  color-scheme: light;
 
-  --background: 28 14% 10%;    /* #1C1810 — warm dark umber/charcoal */
-  --foreground: 36 35% 93%;    /* #EDE8DC — warm off-white */
+  --background: 40 25% 97%;    /* #FAF8F3 — warm white */
+  --foreground: 24 12% 12%;    /* #1E1B17 — deep warm charcoal */
 
-  --border: 30 12% 20%;
-  --input: 30 12% 20%;
-  --ring: 42 95% 55%;
+  --border: 38 18% 88%;
+  --input: 38 18% 88%;
+  --ring: 40 100% 40%;
 
-  --card: 28 12% 14%;          /* #241F15 — slightly lighter warm dark */
-  --card-foreground: 36 35% 93%;
-  --card-border: 30 12% 22%;
+  --card: 0 0% 100%;
+  --card-foreground: 24 12% 12%;
+  --card-border: 38 16% 90%;
 
-  --popover: 28 12% 14%;
-  --popover-foreground: 36 35% 93%;
-  --popover-border: 30 12% 22%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 24 12% 12%;
+  --popover-border: 38 16% 88%;
 
-  --primary: 42 95% 55%;       /* #F5B81A — vivid burnished gold */
-  --primary-foreground: 28 14% 8%;
-  --primary-border: 42 95% 44%;
+  --primary: 40 100% 38%;      /* #C27E00 — rich deep gold, high contrast on white */
+  --primary-foreground: 0 0% 100%;
+  --primary-border: 40 100% 30%;
 
-  --secondary: 30 12% 18%;
-  --secondary-foreground: 36 35% 93%;
-  --secondary-border: 30 12% 24%;
+  --secondary: 38 18% 93%;
+  --secondary-foreground: 24 12% 12%;
+  --secondary-border: 38 16% 86%;
 
-  --muted: 28 10% 16%;
-  --muted-foreground: 32 14% 56%;   /* warm mid-grey */
-  --muted-border: 28 10% 22%;
+  --muted: 38 15% 93%;
+  --muted-foreground: 24 8% 44%;
+  --muted-border: 38 14% 88%;
 
-  --accent: 42 95% 55%;
-  --accent-foreground: 28 14% 8%;
-  --accent-border: 42 95% 44%;
+  --accent: 40 100% 38%;
+  --accent-foreground: 0 0% 100%;
+  --accent-border: 40 100% 30%;
 
   --app-font-sans: 'Manrope', sans-serif;
   --app-font-serif: 'Cinzel', serif;
@@ -105,17 +105,16 @@ html {
 
 /* Glassmorphism utility */
 .glass-panel {
-  background: rgba(28, 24, 16, 0.80);
+  background: rgba(252, 250, 245, 0.88);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(245, 184, 26, 0.18);
-  box-shadow: 0 4px 32px rgba(245, 184, 26, 0.06);
+  border: 1px solid rgba(194, 126, 0, 0.22);
+  box-shadow: 0 4px 32px rgba(194, 126, 0, 0.10);
 }
 
-/* Subtle gold gradient text */
+/* Vivid gold gradient text */
 .text-gold-gradient {
-  background: linear-gradient(135deg, #F9D423 0%, #FF4E50 100%);
-  background: linear-gradient(to right, #f5d061, #e6b835, #c59822);
+  background: linear-gradient(to right, #C27E00, #E8A800, #C27E00);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
