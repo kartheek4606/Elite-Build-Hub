@@ -85,25 +85,16 @@ export default function HomePage() {
         </div>
       </nav>
 
-      {/* Full-screen Nav Menu */}
+      {/* Dropdown Nav Menu */}
       {isMobileMenuOpen && (
-        <div className="fixed inset-0 z-30 bg-background/97 backdrop-blur-lg flex flex-col items-center justify-center gap-6">
-          <div className="flex flex-col items-center gap-5 text-center">
-            <button onClick={() => scrollTo('services')} className="text-2xl font-serif hover:text-primary transition-colors tracking-wide">Services</button>
-            <button onClick={() => scrollTo('why-us')} className="text-2xl font-serif hover:text-primary transition-colors tracking-wide">Why Us</button>
-            <button onClick={() => scrollTo('reviews')} className="text-2xl font-serif hover:text-primary transition-colors tracking-wide">Reviews</button>
-            <button onClick={() => scrollTo('projects-residential')} className="text-2xl font-serif hover:text-primary transition-colors tracking-wide">Residential</button>
-            <button onClick={() => scrollTo('projects-farmhouse')} className="text-2xl font-serif hover:text-primary transition-colors tracking-wide">Farmhouse</button>
-            <button onClick={() => scrollTo('projects-school')} className="text-2xl font-serif hover:text-primary transition-colors tracking-wide">School</button>
-            <button onClick={() => scrollTo('contact')} className="text-2xl font-serif hover:text-primary transition-colors tracking-wide">Contact</button>
-            <button onClick={() => scrollTo('location')} className="text-2xl font-serif hover:text-primary transition-colors tracking-wide">Our Location</button>
-          </div>
-          <button
-            onClick={() => scrollTo('quote')}
-            className="mt-4 bg-primary text-primary-foreground px-10 py-4 text-lg font-serif hover:bg-primary/90 transition-all uppercase tracking-widest"
-          >
-            Get Quote
-          </button>
+        <div className="fixed top-20 right-6 z-30 bg-background border border-border shadow-xl py-3 min-w-[200px]">
+          <button onClick={() => scrollTo('services')} className="w-full text-left px-6 py-3 font-medium text-sm uppercase tracking-widest hover:text-primary hover:bg-muted transition-colors">Services</button>
+          <button onClick={() => scrollTo('why-us')} className="w-full text-left px-6 py-3 font-medium text-sm uppercase tracking-widest hover:text-primary hover:bg-muted transition-colors">Why Us</button>
+          <button onClick={() => scrollTo('reviews')} className="w-full text-left px-6 py-3 font-medium text-sm uppercase tracking-widest hover:text-primary hover:bg-muted transition-colors">Reviews</button>
+          <button onClick={() => scrollTo('contact')} className="w-full text-left px-6 py-3 font-medium text-sm uppercase tracking-widest hover:text-primary hover:bg-muted transition-colors">Contact</button>
+          <button onClick={() => scrollTo('location')} className="w-full text-left px-6 py-3 font-medium text-sm uppercase tracking-widest hover:text-primary hover:bg-muted transition-colors">Our Location</button>
+          <div className="mx-6 my-2 border-t border-border" />
+          <button onClick={() => scrollTo('quote')} className="w-full text-left px-6 py-3 font-semibold text-sm uppercase tracking-widest text-primary hover:bg-primary/10 transition-colors">Get Quote →</button>
         </div>
       )}
 
