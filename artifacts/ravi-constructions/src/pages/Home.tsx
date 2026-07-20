@@ -76,25 +76,11 @@ export default function HomePage() {
             </span>
           </div>
           
-          <div className="hidden md:flex items-center gap-8 text-sm font-medium uppercase tracking-widest text-muted-foreground">
-            <button onClick={() => scrollTo('services')} className="hover:text-primary transition-colors">Services</button>
-            <button onClick={() => scrollTo('why-us')} className="hover:text-primary transition-colors">Why Us</button>
-            <button onClick={() => scrollTo('reviews')} className="hover:text-primary transition-colors">Reviews</button>
-            <button onClick={() => scrollTo('contact')} className="hover:text-primary transition-colors">Contact</button>
-            <button 
-              onClick={() => scrollTo('quote')}
-              className="bg-primary text-primary-foreground px-6 py-2.5 hover:bg-primary/90 transition-all font-semibold"
-            >
-              Get Quote
-            </button>
-          </div>
-
           <button 
-            className="md:hidden text-foreground p-2"
+            className="text-foreground p-2 hover:text-primary transition-colors"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
           >
-
-            {isMobileMenuOpen ? <X /> : <Menu />}
+            {isMobileMenuOpen ? <X className="w-7 h-7" /> : <Menu className="w-7 h-7" />}
           </button>
         </div>
       </nav>
