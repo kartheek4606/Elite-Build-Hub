@@ -46,39 +46,39 @@
 }
 
 :root {
-  /* Midnight Navy + Burnished Gold — timeless luxury */
+  /* Deep Maroon & Burnished Gold — Indian royal luxury */
   color-scheme: dark;
 
-  --background: 222 47% 6%;   /* #070D1A — deep midnight navy */
-  --foreground: 210 30% 96%;
+  --background: 0 48% 6%;      /* #1A0606 — deep royal maroon */
+  --foreground: 36 40% 96%;    /* warm cream white */
 
-  --border: 222 35% 16%;
-  --input: 222 35% 16%;
-  --ring: 42 95% 58%;
+  --border: 0 38% 16%;
+  --input: 0 38% 16%;
+  --ring: 42 92% 54%;
 
-  --card: 222 42% 9%;          /* #0C1526 — slightly lighter navy */
-  --card-foreground: 210 30% 96%;
-  --card-border: 222 35% 18%;
+  --card: 0 44% 9%;            /* #270A0A — slightly lighter maroon */
+  --card-foreground: 36 40% 96%;
+  --card-border: 0 38% 19%;
 
-  --popover: 222 42% 9%;
-  --popover-foreground: 210 30% 96%;
-  --popover-border: 222 35% 18%;
+  --popover: 0 44% 9%;
+  --popover-foreground: 36 40% 96%;
+  --popover-border: 0 38% 19%;
 
-  --primary: 42 95% 56%;       /* #F5B827 — burnished gold */
-  --primary-foreground: 222 47% 6%;
-  --primary-border: 42 95% 46%;
+  --primary: 42 92% 54%;       /* #F2AC18 — burnished gold */
+  --primary-foreground: 0 48% 6%;
+  --primary-border: 42 92% 44%;
 
-  --secondary: 222 35% 14%;
-  --secondary-foreground: 210 30% 96%;
-  --secondary-border: 222 35% 20%;
+  --secondary: 0 38% 13%;
+  --secondary-foreground: 36 40% 96%;
+  --secondary-border: 0 38% 20%;
 
-  --muted: 222 35% 12%;
-  --muted-foreground: 218 20% 58%;
-  --muted-border: 222 35% 18%;
+  --muted: 0 35% 11%;
+  --muted-foreground: 20 18% 58%;  /* warm grey */
+  --muted-border: 0 35% 17%;
 
-  --accent: 42 95% 56%;
-  --accent-foreground: 222 47% 6%;
-  --accent-border: 42 95% 46%;
+  --accent: 42 92% 54%;
+  --accent-foreground: 0 48% 6%;
+  --accent-border: 42 92% 44%;
 
   --app-font-sans: 'Manrope', sans-serif;
   --app-font-serif: 'Cinzel', serif;
@@ -105,10 +105,10 @@ html {
 
 /* Glassmorphism utility */
 .glass-panel {
-  background: rgba(7, 13, 26, 0.75);
+  background: rgba(26, 6, 6, 0.78);
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(245, 184, 39, 0.12);
+  border: 1px solid rgba(242, 172, 24, 0.15);
 }
 
 /* Subtle gold gradient text */
